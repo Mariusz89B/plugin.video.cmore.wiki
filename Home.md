@@ -1,0 +1,50 @@
+# Support us!
+
+All donations are appreciated.<br>
+https://www.paypal.me/mariusz89b
+
+
+## Disclaimer
+
+This add-on is unoffical and is not endorsed or supported by any of the services provided in any way. 
+Any trademarks used belong to their owning companies and organisations. 
+
+Logging on to websites is done through the services of a television provider,
+through a standard application programming interface (API) request.
+
+
+## Regulations
+
+Detailed regulations of the television providers can be found on their websites.
+
+* **C More** - https://www.cmore.se/artiklar/anvandarvillkor/
+
+
+
+Subscription fees are made on the television providers website and are not linked to the add-on.
+
+More information on licensed television providers is found here:
+
+Sweden - Post- och telestyrelsen
+https://www.pts.se/
+
+
+## DRM protected streams
+
+Some content is DRM protected and requires the proprietary decryption module 
+Widevine CDM for playback. You will be prompted to install this if you're attempting to
+play a stream without the binary installed.
+
+Most Android devices have built-in support for Widevine DRM and doesn't require 
+any additional binaries. You can see if your Android device supports Widevine DRM by 
+using the DRM Info app available in Play Store.
+
+
+## License
+
+This add-on is licensed under the **`GNU GENERAL PUBLIC LICENSE Version 3`** and **`MIT LICENSE`**. 
+Please see the **`LICENSE.txt`** file for details.
+
+![](https://github.com/Mariusz89B/plugin.video.cmore/blob/main/resources/fanart.jpg?raw=true)
+
+Copyright Mariusz89B © 2022
