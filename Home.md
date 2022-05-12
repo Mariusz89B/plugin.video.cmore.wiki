@@ -1,9 +1,3 @@
-# Support us!
-
-All donations are appreciated.<br>
-https://www.paypal.me/mariusz89b
-
-
 ## Disclaimer
 
 This add-on is unoffical and is not endorsed or supported by any of the services provided in any way. 
