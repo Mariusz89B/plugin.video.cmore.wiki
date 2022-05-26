@@ -1,4 +1,4 @@
-<p align="center"><img src="https://i.imgur.com/ZJOA2QS.jpg" width="50%" height="50%"></p>
+<p align="left"><img src="https://i.imgur.com/ZJOA2QS.jpg" width="30%" height="30%"></p>
 
 ![](https://i.imgur.com/7WktlDw.jpg)
 
